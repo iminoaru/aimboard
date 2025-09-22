@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+DerivedData/
+build/
+*.xcworkspacedata
+*.xcuserstate
+**/xcuserdata/
+**/*.xcuserdatad/
+*.xcscmblueprint
+*.xccheckout
+*.xcresult
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Packages/
+Package.pins
+
+# Logs
+*.log
+
+# Archives/Products
+*.xcarchive
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Editors
+.vscode/
+.idea/
+
+# Misc
+*.orig
+*.swp
+*.tmp

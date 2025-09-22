@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		2D1E8F1E2E81BBC0002BD78F /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2D1E8F012E81BB9B002BD78F /* WidgetKit.framework */; };
+		2D1E8F1F2E81BBC0002BD78F /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2D1E8F032E81BB9B002BD78F /* SwiftUI.framework */; };
+		2D1E8F2E2E81BBC0002BD78F /* AimBoardWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2D1E8F1D2E81BBC0002BD78F /* AimBoardWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		2D1E8EDB2E81A45C002BD78F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,13 +27,55 @@
 			remoteGlobalIDString = 2D1E8ECC2E81A45B002BD78F;
 			remoteInfo = aimboard;
 		};
+		2D1E8F112E81BB9C002BD78F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2D1E8EC52E81A45B002BD78F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2D1E8EFE2E81BB9B002BD78F;
+			remoteInfo = AimBoarddWidgetExtension;
+		};
+		2D1E8F2C2E81BBC0002BD78F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2D1E8EC52E81A45B002BD78F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2D1E8F1C2E81BBC0002BD78F;
+			remoteInfo = AimBoardWidgetExtension;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		2D1E8F182E81BB9C002BD78F /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				2D1E8F2E2E81BBC0002BD78F /* AimBoardWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		2D1E8ECD2E81A45B002BD78F /* aimboard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = aimboard.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2D1E8EDA2E81A45C002BD78F /* aimboardTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = aimboardTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2D1E8EE42E81A45C002BD78F /* aimboardUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = aimboardUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2D1E8EFF2E81BB9B002BD78F /* AimBoarddWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AimBoarddWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		2D1E8F012E81BB9B002BD78F /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		2D1E8F032E81BB9B002BD78F /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		2D1E8F1D2E81BBC0002BD78F /* AimBoardWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AimBoardWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		2D1E8F2F2E81BBC0002BD78F /* Exceptions for "AimBoardWidget" folder in "AimBoardWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 2D1E8F1C2E81BBC0002BD78F /* AimBoardWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		2D1E8ECF2E81A45B002BD78F /* aimboard */ = {
@@ -43,6 +91,14 @@
 		2D1E8EE72E81A45C002BD78F /* aimboardUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = aimboardUITests;
+			sourceTree = "<group>";
+		};
+		2D1E8F202E81BBC0002BD78F /* AimBoardWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				2D1E8F2F2E81BBC0002BD78F /* Exceptions for "AimBoardWidget" folder in "AimBoardWidgetExtension" target */,
+			);
+			path = AimBoardWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,6 +125,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		2D1E8EFC2E81BB9B002BD78F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2D1E8F1A2E81BBC0002BD78F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D1E8F1F2E81BBC0002BD78F /* SwiftUI.framework in Frameworks */,
+				2D1E8F1E2E81BBC0002BD78F /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -78,6 +150,8 @@
 				2D1E8ECF2E81A45B002BD78F /* aimboard */,
 				2D1E8EDD2E81A45C002BD78F /* aimboardTests */,
 				2D1E8EE72E81A45C002BD78F /* aimboardUITests */,
+				2D1E8F202E81BBC0002BD78F /* AimBoardWidget */,
+				2D1E8F002E81BB9B002BD78F /* Frameworks */,
 				2D1E8ECE2E81A45B002BD78F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,8 +162,19 @@
 				2D1E8ECD2E81A45B002BD78F /* aimboard.app */,
 				2D1E8EDA2E81A45C002BD78F /* aimboardTests.xctest */,
 				2D1E8EE42E81A45C002BD78F /* aimboardUITests.xctest */,
+				2D1E8EFF2E81BB9B002BD78F /* AimBoarddWidgetExtension.appex */,
+				2D1E8F1D2E81BBC0002BD78F /* AimBoardWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		2D1E8F002E81BB9B002BD78F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				2D1E8F012E81BB9B002BD78F /* WidgetKit.framework */,
+				2D1E8F032E81BB9B002BD78F /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -102,10 +187,13 @@
 				2D1E8EC92E81A45B002BD78F /* Sources */,
 				2D1E8ECA2E81A45B002BD78F /* Frameworks */,
 				2D1E8ECB2E81A45B002BD78F /* Resources */,
+				2D1E8F182E81BB9C002BD78F /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				2D1E8F122E81BB9C002BD78F /* PBXTargetDependency */,
+				2D1E8F2D2E81BBC0002BD78F /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				2D1E8ECF2E81A45B002BD78F /* aimboard */,
@@ -163,6 +251,47 @@
 			productReference = 2D1E8EE42E81A45C002BD78F /* aimboardUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		2D1E8EFE2E81BB9B002BD78F /* AimBoarddWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2D1E8F152E81BB9C002BD78F /* Build configuration list for PBXNativeTarget "AimBoarddWidgetExtension" */;
+			buildPhases = (
+				2D1E8EFB2E81BB9B002BD78F /* Sources */,
+				2D1E8EFC2E81BB9B002BD78F /* Frameworks */,
+				2D1E8EFD2E81BB9B002BD78F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AimBoarddWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = AimBoarddWidgetExtension;
+			productReference = 2D1E8EFF2E81BB9B002BD78F /* AimBoarddWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		2D1E8F1C2E81BBC0002BD78F /* AimBoardWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2D1E8F302E81BBC0002BD78F /* Build configuration list for PBXNativeTarget "AimBoardWidgetExtension" */;
+			buildPhases = (
+				2D1E8F192E81BBC0002BD78F /* Sources */,
+				2D1E8F1A2E81BBC0002BD78F /* Frameworks */,
+				2D1E8F1B2E81BBC0002BD78F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				2D1E8F202E81BBC0002BD78F /* AimBoardWidget */,
+			);
+			name = AimBoardWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = AimBoardWidgetExtension;
+			productReference = 2D1E8F1D2E81BBC0002BD78F /* AimBoardWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +313,9 @@
 						CreatedOnToolsVersion = 26.0;
 						TestTargetID = 2D1E8ECC2E81A45B002BD78F;
 					};
+					2D1E8F1C2E81BBC0002BD78F = {
+						CreatedOnToolsVersion = 26.0;
+					};
 				};
 			};
 			buildConfigurationList = 2D1E8EC82E81A45B002BD78F /* Build configuration list for PBXProject "aimboard" */;
@@ -203,6 +335,7 @@
 				2D1E8ECC2E81A45B002BD78F /* aimboard */,
 				2D1E8ED92E81A45C002BD78F /* aimboardTests */,
 				2D1E8EE32E81A45C002BD78F /* aimboardUITests */,
+				2D1E8F1C2E81BBC0002BD78F /* AimBoardWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +356,20 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		2D1E8EE22E81A45C002BD78F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2D1E8EFD2E81BB9B002BD78F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2D1E8F1B2E81BBC0002BD78F /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +400,20 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		2D1E8EFB2E81BB9B002BD78F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2D1E8F192E81BBC0002BD78F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +426,16 @@
 			isa = PBXTargetDependency;
 			target = 2D1E8ECC2E81A45B002BD78F /* aimboard */;
 			targetProxy = 2D1E8EE52E81A45C002BD78F /* PBXContainerItemProxy */;
+		};
+		2D1E8F122E81BB9C002BD78F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2D1E8EFE2E81BB9B002BD78F /* AimBoarddWidgetExtension */;
+			targetProxy = 2D1E8F112E81BB9C002BD78F /* PBXContainerItemProxy */;
+		};
+		2D1E8F2D2E81BBC0002BD78F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2D1E8F1C2E81BBC0002BD78F /* AimBoardWidgetExtension */;
+			targetProxy = 2D1E8F2C2E81BBC0002BD78F /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -533,6 +704,134 @@
 			};
 			name = Release;
 		};
+		2D1E8F162E81BB9C002BD78F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3Z8675L4X5;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AimBoarddWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AimBoarddWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sgaud.aimboard.AimBoarddWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2D1E8F172E81BB9C002BD78F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3Z8675L4X5;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AimBoarddWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AimBoarddWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sgaud.aimboard.AimBoarddWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		2D1E8F312E81BBC0002BD78F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3Z8675L4X5;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AimBoardWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AimBoardWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sgaud.aimboard.AimBoardWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2D1E8F322E81BBC0002BD78F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3Z8675L4X5;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AimBoardWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = AimBoardWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sgaud.aimboard.AimBoardWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -568,6 +867,24 @@
 			buildConfigurations = (
 				2D1E8EF52E81A45C002BD78F /* Debug */,
 				2D1E8EF62E81A45C002BD78F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2D1E8F152E81BB9C002BD78F /* Build configuration list for PBXNativeTarget "AimBoarddWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2D1E8F162E81BB9C002BD78F /* Debug */,
+				2D1E8F172E81BB9C002BD78F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2D1E8F302E81BBC0002BD78F /* Build configuration list for PBXNativeTarget "AimBoardWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2D1E8F312E81BBC0002BD78F /* Debug */,
+				2D1E8F322E81BBC0002BD78F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
