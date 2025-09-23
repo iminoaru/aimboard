@@ -4,42 +4,45 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Aimboard — macOS Widget</title>
+    <link rel="icon" type="image/png" href="icon.png" />
     <link rel="stylesheet" href="style.css" />
     <meta name="description" content="A secure, lightweight, customizable macOS widget to keep you on track." />
   </head>
   <body>
     <header class="container">
       <div class="hero">
-        <img class="logo" src="icon.png" alt="Aimboard icon" />
-        <h1>Aimboard</h1>
-        <p class="tag">A secure, lightweight, customizable macOS widget to keep you on track.</p>
+        <div class="hero-head">
+          <img class="logo squircle" src="icon.png" alt="Aimboard icon" />
+          <h1>AimBoard</h1>
+        </div>
+        <p class="tag" style="color: #747474">
+          Minimal macOS <span class="ink">widget</span> that lives on your home screen and reminds you of your <span class="ink">aims</span>. Secure, customizable and lightweight with <span class="ink">under a megabyte of code</span>.<br>
+          Opensource, built with SwiftUI and WidgetKit.
+        </p>
         <div class="cta">
-          <a class="btn" href="../aimboard.dmg">Download App</a>
-          <a class="btn ghost" href="https://github.com/">GitHub</a>
+          <a class="btn" href="https://github.com/iminoaru/aimboard/releases/download/v1.0.0/aimboard.dmg">Download App</a>
+          <a class="btn ghost" href="https://github.com/iminoaru/aimboard" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
       </div>
     </header>
 
-    <main class="container">
+    <main class="container" style="flex: 1 0 auto;">
       <section class="shots">
-        <img src="solid.png" alt="Aimboard screenshot 1" />
-        <img src="liquid.png" alt="Aimboard screenshot 2" />
+        <figure>
+          <img class="squircle" src="solid.png" alt="focused" />
+          <figcaption>focused</figcaption>
+        </figure>
+        <figure>
+          <img class="squircle" src="liquid.png" alt="unfocused" />
+          <figcaption>unfocused</figcaption>
+        </figure>
       </section>
 
-      <section class="features">
-        <h2>Why Aimboard?</h2>
-        <ul>
-          <li>2×2 layout: Year · Month · Week · Today</li>
-          <li>Bulleted inputs (newline / comma / semicolon)</li>
-          <li>Countdown badges for days/hours left</li>
-          <li>Liquid glass aesthetic, adaptive contrast</li>
-          <li>No App Groups required — configure from the widget</li>
-        </ul>
-      </section>
+      
     </main>
 
-    <footer class="container foot">
-      <small>Made for macOS 26 • Built with SwiftUI & WidgetKit</small>
+    <footer class="container foot" style="margin-top: auto;">
+      <small>Made for macOS 26 · by <a class="ink" href="https://sgaud.com" target="_blank" rel="noopener noreferrer">Sarthak</a></small>
     </footer>
   </body>
   </html>

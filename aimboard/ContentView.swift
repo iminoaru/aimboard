@@ -16,9 +16,9 @@ struct ContentView: View {
                 .font(.headline)
             VStack(alignment: .leading, spacing: 8) {
                 Text("1. Right‑click the desktop and choose ‘Edit Widgets’.")
-                Text("2. Search for ‘Aimboard’. Add the Medium or Large widget.")
+                Text("2. Search for ‘Aimboard’. Add the widget.")
                 Text("3. Right‑click the widget → ‘Edit Aimboard’.")
-                Text("4. Fill Year, Month, Week, Today. Use commas, semicolons, or new lines for bullets.")
+                Text("4. Fill Year, Month, Week, Today. Use commasto separate bullets.")
                 Text("5. Adjust visible counts if you want more/less items per section.")
             }
             Divider()
