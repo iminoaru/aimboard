@@ -22,7 +22,7 @@ struct AimboardWidgetView: View {
                 HStack(spacing: 8) {
                     cell(title: "Year", value: y, style: .secondary)
                         .frame(maxWidth: .infinity, alignment: .leading)
-                    separatorVertical
+                    separatorVerticalTop
                     cell(title: "Month", value: m, style: .secondary)
                         .frame(maxWidth: .infinity, alignment: .leading)
                 }
@@ -33,7 +33,7 @@ struct AimboardWidgetView: View {
                 HStack(spacing: 8) {
                     cell(title: "Week", value: w, style: .secondary)
                         .frame(maxWidth: .infinity, alignment: .leading)
-                    separatorVertical
+                    separatorVerticalBottom
                     todayCell(title: "Today", value: t)
                         .frame(maxWidth: .infinity, alignment: .leading)
                 }
@@ -149,7 +149,15 @@ struct AimboardWidgetView: View {
     }
 
     // Separators
-    private var separatorVertical: some View {
+    private var separatorVerticalTop: some View {
+        Rectangle()
+            .fill(Color.primary.opacity(0.20))
+            .frame(width: 1)
+            .padding(.top, 4)
+            .padding(.bottom, 4)
+    }
+
+    private var separatorVerticalBottom: some View {
         Rectangle()
             .fill(Color.primary.opacity(0.20))
             .frame(width: 1)

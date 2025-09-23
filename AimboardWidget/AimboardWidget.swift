@@ -15,8 +15,8 @@ struct AimboardWidget: Widget {
             AimboardWidgetView(entry: entry)
                 .containerBackground(.regularMaterial, for: .widget)
         }
-        .configurationDisplayName("Aimboard")
-        .description("Year, Month, Week, Today at a glance")
-        .supportedFamilies([.systemMedium, .systemLarge])
+        .configurationDisplayName("AimBoard")
+        .description("Add your aims, separated by commas.")
+        .supportedFamilies([.systemLarge])
     }
 }
